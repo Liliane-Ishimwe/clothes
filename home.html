@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Clothes AI Detector</title>
+
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.10.0"></script>
+    <!-- MobileNet -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div class="container">
+<h3>Choose Clothes </h3>
+
+<input type="file" id="imageInput" accept="image/*">
+<br><br>
+
+<img id="img" width="250">
+<br><br>
+
+<button id="analyzeBtn">Analyze</button>
+
+<p id="output"></p>
+
+<script src="scripts.js"></script>
+</body>
+</html>
